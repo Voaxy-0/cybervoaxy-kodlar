@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <!-- İkinci katman: yalnızca bu klasördeki betikler çalışabilir. -->
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' file:; object-src 'none'; base-uri 'none'">
+  <title>Güvenli yorum kutusu</title>
+</head>
+<body>
+  <h1>Güvenli yorum kutusu</h1>
+  <form id="form">
+    <label for="kutu">Yorumun</label>
+    <input id="kutu" maxlength="300" required>
+    <button>Yorumu ekle</button>
+  </form>
+  <div id="liste"></div>
+  <script src="yorum.js"></script>
+</body>
+</html>
