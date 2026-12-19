@@ -8,6 +8,8 @@ CyberVoaxy videolarında anlattığımız kodlar ve kurulum rehberleri. Her klas
 | 016 | C ile sistem programlama: bellek taşması | [016-c-sistem-programlama](016-c-sistem-programlama/REHBER.md) |
 | 020 | Python ile IP adresi analizi | [020-python-ip-adresi](020-python-ip-adresi/REHBER.md) |
 | 024 | C++ ile düşük seviyeli programlama: güvenli bellek | [024-c-dusuk-seviyeli](024-c-dusuk-seviyeli/REHBER.md) |
+| 028 | Python ile SHA-256 dosya özeti | [028-python-sha-256](028-python-sha-256/REHBER.md) |
+| 032 | JavaScript güvenliği: güvenli yorum kutusu | [032-javascript-guvenligi](032-javascript-guvenligi/REHBER.md) |
 
 ## Kullanmadan önce oku
 
