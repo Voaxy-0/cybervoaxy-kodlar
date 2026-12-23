@@ -1,0 +1,7 @@
+*.o
+*.exe
+guvenli
+test_guvenli_str
+guvenli_san
+test_san
+test_girdi.tmp
