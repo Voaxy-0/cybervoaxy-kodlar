@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+kapsam.txt
+rapor.json
+rapor.csv
+rapor.txt
