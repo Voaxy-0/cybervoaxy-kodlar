@@ -1,0 +1,7 @@
+*.o
+*.exe
+*.tmp
+guvenli_bellek
+test_guvenli_bellek
+guvenli_bellek_san
+test_san
